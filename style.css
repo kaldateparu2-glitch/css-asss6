@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+header {
+    background: #222;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+.hero {
+    background: #6c4de6;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+button {
+    background: #ff9800;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.heading {
+    text-align: center;
+    margin: 30px;
+}
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.card {
+    background: white;
+    padding: 15px;
+    width: 280px;
+    text-align: center;
+    border-radius: 10px;
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.content {
+    background: white;
+    margin: 40px auto;
+    padding: 30px;
+    max-width: 800px;
+    text-align: center;
+}
+form input,
+form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+    .hero {
+        padding: 40px 10px;
+    }
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 90%;
+    }
+    .content {
+        margin: 20px;
+    }
+}
